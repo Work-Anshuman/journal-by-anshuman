@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+src-tauri/target/
+*.log
+.DS_Store
+Thumbs.db
+# Portable-mode data if you test the exe inside the repo
+Journal Data/

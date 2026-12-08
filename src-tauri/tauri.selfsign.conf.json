@@ -1,0 +1,1 @@
+{ "bundle": { "windows": { "signCommand": "pwsh -NoProfile -ExecutionPolicy Bypass -File C:/Users/anshu/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/4950be17-80f1-45e3-8d4d-9964f93d3490/64b4ab42-1ff2-4ce3-a7ec-8e2940e6919a/scratch-2026-12-08-a615c2/journal/src-tauri/sign-local.ps1 %1" } } }
